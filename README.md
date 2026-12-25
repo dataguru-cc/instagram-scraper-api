@@ -2,15 +2,15 @@
 
 Scrape Instagram with a JSON API. This repo has working Python examples for DataGuru's Instagram scraper APIs: Instagram Comments, Instagram Post and Instagram Profile.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0008 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0011 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Instagram APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Instagram Comments](#instagram-comments) | Get the public comments on an Instagram post or reel. | $0.001 | [https://dataguru.cc/apis/instagram-comments/](https://dataguru.cc/apis/instagram-comments/) |
-| [Instagram Post](#instagram-post) | Get the details of a public Instagram post or reel: caption, hashtags, tagged users, media and engagement. | $0.0008 | [https://dataguru.cc/apis/instagram-post/](https://dataguru.cc/apis/instagram-post/) |
-| [Instagram Profile](#instagram-profile) | Get a public Instagram profile: name, bio, link, follower and following counts and more. | $0.0008 | [https://dataguru.cc/apis/instagram-profile/](https://dataguru.cc/apis/instagram-profile/) |
+| [Instagram Comments](#instagram-comments) | Get the public comments on an Instagram post or reel. | $0.0012 | [https://dataguru.cc/apis/instagram-comments/](https://dataguru.cc/apis/instagram-comments/) |
+| [Instagram Post](#instagram-post) | Get the details of a public Instagram post or reel: caption, hashtags, tagged users, media and engagement. | $0.0012 | [https://dataguru.cc/apis/instagram-post/](https://dataguru.cc/apis/instagram-post/) |
+| [Instagram Profile](#instagram-profile) | Get a public Instagram profile: name, bio, link, follower and following counts and more. | $0.0011 | [https://dataguru.cc/apis/instagram-profile/](https://dataguru.cc/apis/instagram-profile/) |
 
 ## Quick start
 
@@ -45,7 +45,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get the public comments on an Instagram post or reel.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/instagram/comments`
-- Price: $0.001 per successful request ($1.00 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/instagram-comments/
 - Documentation: https://dataguru.cc/documentation/instagram-comments/
@@ -157,7 +157,7 @@ Values are type placeholders from the API's published schema, not real data.
 Get the details of a public Instagram post or reel: caption, hashtags, tagged users, media and engagement.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/instagram/post`
-- Price: $0.0008 per successful request ($0.80 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/instagram-post/
 - Documentation: https://dataguru.cc/documentation/instagram-post/
@@ -286,7 +286,7 @@ Values are type placeholders from the API's published schema, not real data.
 Get a public Instagram profile: name, bio, link, follower and following counts and more.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/instagram/profile`
-- Price: $0.0008 per successful request ($0.80 per 1,000)
+- Price: $0.0011 per successful request ($1.10 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/instagram-profile/
 - Documentation: https://dataguru.cc/documentation/instagram-profile/

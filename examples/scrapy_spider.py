@@ -1,9 +1,9 @@
 """Instagram scraper API: Scrapy spider example.
 
 Runs DataGuru's Instagram APIs and prints the JSON they return:
-  - Instagram Comments: $0.001 per successful request ($1.00 per 1,000)
-  - Instagram Post: $0.0008 per successful request ($0.80 per 1,000)
-  - Instagram Profile: $0.0008 per successful request ($0.80 per 1,000)
+  - Instagram Comments: $0.0012 per successful request ($1.20 per 1,000)
+  - Instagram Post: $0.0012 per successful request ($1.20 per 1,000)
+  - Instagram Profile: $0.0011 per successful request ($1.10 per 1,000)
 
 Setup:
     pip install -r requirements.txt
