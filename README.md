@@ -46,7 +46,7 @@ Get the public comments on an Instagram post or reel.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/instagram/comments`
 - Price: $0.0012 per successful request ($1.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/instagram-comments/
 - Documentation: https://dataguru.cc/documentation/instagram-comments/
 
@@ -158,7 +158,7 @@ Get the details of a public Instagram post or reel: caption, hashtags, tagged us
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/instagram/post`
 - Price: $0.0012 per successful request ($1.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/instagram-post/
 - Documentation: https://dataguru.cc/documentation/instagram-post/
 
@@ -287,7 +287,7 @@ Get a public Instagram profile: name, bio, link, follower and following counts a
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/instagram/profile`
 - Price: $0.0011 per successful request ($1.10 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/instagram-profile/
 - Documentation: https://dataguru.cc/documentation/instagram-profile/
 
